@@ -24,6 +24,9 @@ This project focuses on analysing an online retail dataset using Tableau to unde
 - Data visualization using Tableau.
 - Understanding business requirements.
 - Presenting insights for decision-making.
+- ## Dashboard Preview
+
+![Online Retail Dashboard](Online_Retail_Dashboard.png)
 
 ## Conclusion
 This project provided practical experience in analysing retail data and presenting insights using Tableau.
